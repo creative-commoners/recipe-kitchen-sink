@@ -28,12 +28,13 @@
         "symbiote/silverstripe-gridfieldextensions": "5.x-dev",
         "symbiote/silverstripe-queuedjobs": "6.x-dev",
         "colymba/gridfield-bulk-editing-tools": "5.x-dev",
-        "tractorcow/silverstripe-fluent": "8.x-dev",
+        "tractorcow/silverstripe-fluent": "dev-pulls/8/recursive-publisher as 8.x-dev",
         "silverstripe/dynamodb": "6.x-dev",
         "silverstripe/linkfield": "5.x-dev",
         "silverstripe/graphql": "6.x-dev",
         "silverstripe/campaign-admin": "3.x-dev",
-        "silverstripe/environmentcheck": "4.x-dev"
+        "silverstripe/environmentcheck": "4.x-dev",
+        "silverstripe/versioned": "dev-pulls/3/recursive-publisher as 3.x-dev"
     },
     "require-dev": {
         "silverstripe/webauthn-authenticator": "6.x-dev",
@@ -60,5 +61,15 @@
         }
     },
     "prefer-stable": true,
-    "minimum-stability": "dev"
+    "minimum-stability": "dev",
+    "repositories": {
+        "versioned": {
+            "type": "vcs",
+            "url": "https://github.com/creative-commoners/silverstripe-versioned.git"
+        },
+        "fluent": {
+            "type": "vcs",
+            "url": "https://github.com/creative-commoners/silverstripe-fluent.git"
+        }
+    }
 }

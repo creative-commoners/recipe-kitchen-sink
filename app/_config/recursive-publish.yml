@@ -1,0 +1,5 @@
+---
+Name: recursive-publish-ci
+---
+SilverStripe\Versioned\RecursivePublishable:
+  create_inferred_changesets: false
