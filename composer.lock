@@ -6667,7 +6667,7 @@
             "version": "dev-pulls/3/recursive-publisher",
             "source": {
                 "type": "git",
-                "url": "git@github.com:creative-commoners/silverstripe-versioned.git",
+                "url": "https://github.com/creative-commoners/silverstripe-versioned.git",
                 "reference": "1ea33bf1e01e1064a1fefda2278e1be11b806d33"
             },
             "dist": {
@@ -9602,7 +9602,7 @@
             "version": "dev-pulls/8/recursive-publisher",
             "source": {
                 "type": "git",
-                "url": "git@github.com:creative-commoners/silverstripe-fluent.git",
+                "url": "https://github.com/creative-commoners/silverstripe-fluent.git",
                 "reference": "c2e133ba71f3a551735bd50be275c6f1083fed6e"
             },
             "dist": {
