@@ -6668,12 +6668,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/creative-commoners/silverstripe-versioned.git",
-                "reference": "1ea33bf1e01e1064a1fefda2278e1be11b806d33"
+                "reference": "c83ac6dbc93b7d63c182f9ea101885234190d250"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/creative-commoners/silverstripe-versioned/zipball/1ea33bf1e01e1064a1fefda2278e1be11b806d33",
-                "reference": "1ea33bf1e01e1064a1fefda2278e1be11b806d33",
+                "url": "https://api.github.com/repos/creative-commoners/silverstripe-versioned/zipball/c83ac6dbc93b7d63c182f9ea101885234190d250",
+                "reference": "c83ac6dbc93b7d63c182f9ea101885234190d250",
                 "shasum": ""
             },
             "require": {
